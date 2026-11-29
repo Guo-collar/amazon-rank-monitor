@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T12:52:38.917Z",
+  "timestamp": "2026-11-29T22:25:45.387Z",
   "marketplace": "www.amazon.com",
   "asin": "B0H1X8PBZX",
   "results": [
@@ -20,7 +20,7 @@
     {
       "keyword": "cat water fountain wireless",
       "asin": "B0H1X8PBZX",
-      "rank": 45,
+      "rank": 60,
       "page": 1,
       "error": null
     }
