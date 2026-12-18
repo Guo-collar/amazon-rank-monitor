@@ -1,26 +1,26 @@
 {
-  "timestamp": "2026-12-18T03:38:57.018Z",
+  "timestamp": "2026-12-18T10:15:33.859Z",
   "marketplace": "www.amazon.com",
   "asin": "B0H1X8PBZX",
   "results": [
     {
       "keyword": "wireless cat water fountain",
       "asin": "B0H1X8PBZX",
-      "rank": 47,
-      "page": 1,
+      "rank": 66,
+      "page": 2,
       "error": null
     },
     {
       "keyword": "cordless cat water fountain",
       "asin": "B0H1X8PBZX",
-      "rank": 31,
+      "rank": 56,
       "page": 1,
       "error": null
     },
     {
       "keyword": "cat water fountain wireless",
       "asin": "B0H1X8PBZX",
-      "rank": 24,
+      "rank": 39,
       "page": 1,
       "error": null
     }
